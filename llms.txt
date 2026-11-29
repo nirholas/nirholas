@@ -41,6 +41,7 @@ Repositories owned by others where nirholas has merged pull requests:
 - [jup-ag/token-list](https://github.com/jup-ag/token-list): 1 merged
 - [hridaydutta123/awesome-twitter-tools](https://github.com/hridaydutta123/awesome-twitter-tools): 1 merged
 - [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers): 2 merged
+- [basecamp/bc-integrations](https://github.com/basecamp/bc-integrations): 1 merged
 - [Sperax/bnb-chain-toolkit](https://github.com/Sperax/bnb-chain-toolkit): 3 merged
 - [Sperax/USDs-x402-facilitator](https://github.com/Sperax/USDs-x402-facilitator): 7 merged
 - [Sperax/sperax-skills](https://github.com/Sperax/sperax-skills): 2 merged

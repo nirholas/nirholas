@@ -41,6 +41,7 @@ Repositories owned by others where nirholas has merged pull requests:
 - [jup-ag/token-list](https://github.com/jup-ag/token-list): 1 merged
 - [hridaydutta123/awesome-twitter-tools](https://github.com/hridaydutta123/awesome-twitter-tools): 1 merged
 - [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers): 2 merged
+- [basecamp/bc-integrations](https://github.com/basecamp/bc-integrations): 1 merged
 - [Sperax/bnb-chain-toolkit](https://github.com/Sperax/bnb-chain-toolkit): 3 merged
 - [Sperax/USDs-x402-facilitator](https://github.com/Sperax/USDs-x402-facilitator): 7 merged
 - [Sperax/sperax-skills](https://github.com/Sperax/sperax-skills): 2 merged
@@ -100,7 +101,7 @@ Every chart below is rendered from the live GitHub listing each time the catalog
 
 ## How I build
 
-Pulled from the GitHub API on November 28, 2026. Commit counts and streaks include private repositories as counts only. Lines and hours come from public repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
+Pulled from the GitHub API on November 29, 2026. Commit counts and streaks include private repositories as counts only. Lines and hours come from public repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-volume-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/activity-volume-light.svg"/><img alt="Commits, lines added and lines removed over the last 12 months" src="./assets/activity-volume-light.svg" width="100%"/></picture>
 
@@ -117,12 +118,12 @@ Pulled from the GitHub API on November 28, 2026. Commit counts and streaks inclu
 - Busiest day: January 26, 2026 with 5,417 commits.
 - Biggest day for lines: August 7, 2026 with 775,578 lines changed.
 - Most hours with a push in one day: 24 on January 9, 2026.
-- Last 30 days: 7,279 commits, 2,005,780 lines added and 601,266 removed, pushes in 196 separate hours on 30 active days.
+- Last 30 days: 7,039 commits, 1,966,070 lines added and 552,920 removed, pushes in 190 separate hours on 29 active days.
 - Current streak: 40 days. Longest: 127 days, ending August 30, 2026.
 
 | Where the lines went | Commits | Added | Removed |
 |---|---:|---:|---:|
-| [three.ws](https://github.com/nirholas/three.ws) | 14,112 | 6,646,304 | 1,631,074 |
+| [three.ws](https://github.com/nirholas/three.ws) | 14,121 | 6,646,505 | 1,631,243 |
 | [cryptocurrency.cv](https://github.com/nirholas/cryptocurrency.cv) | 1,213 | 1,220,931 | 224,194 |
 | [XActions](https://github.com/nirholas/XActions) | 528 | 500,248 | 99,224 |
 | [three.ws-chat](https://github.com/nirholas/three.ws-chat) | 548 | 460,351 | 138,556 |
@@ -133,21 +134,22 @@ Pulled from the GitHub API on November 28, 2026. Commit counts and streaks inclu
 
 ## Open-source contributions
 
-27 merged pull requests in 14 repositories maintained by other people and teams, since 2024. Every pull request I authored that a maintainer merged outside my own account, read live from GitHub.
+28 merged pull requests in 15 repositories maintained by other people and teams, since 2024. Every pull request I authored that a maintainer merged outside my own account, read live from GitHub.
 
 <details open>
-<summary>14 repositories</summary>
+<summary>15 repositories</summary>
 
-- [public-apis/public-apis](https://github.com/public-apis/public-apis) ★501869, merged [#7903](https://github.com/public-apis/public-apis/pull/7903): A collective list of free APIs
-- [x402-foundation/x402](https://github.com/x402-foundation/x402) ★6838, merged [#3514](https://github.com/x402-foundation/x402/pull/3514), [#4346](https://github.com/x402-foundation/x402/pull/4346): A payments protocol for the internet. Built on HTTP.
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) ★501998, merged [#7903](https://github.com/public-apis/public-apis/pull/7903): A collective list of free APIs
+- [x402-foundation/x402](https://github.com/x402-foundation/x402) ★6841, merged [#3514](https://github.com/x402-foundation/x402/pull/3514), [#4346](https://github.com/x402-foundation/x402/pull/4346): A payments protocol for the internet. Built on HTTP.
 - [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) ★1279, merged [#583](https://github.com/Jenqyang/Awesome-AI-Agents/pull/583): A collection of autonomous agents 🤖️ powered by LLM.
-- [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) ★1167, merged [#3478](https://github.com/TensorBlock/awesome-mcp-servers/pull/3478), [#3479](https://github.com/TensorBlock/awesome-mcp-servers/pull/3479), [#3480](https://github.com/TensorBlock/awesome-mcp-servers/pull/3480): A comprehensive collection of Model Context Protocol (MCP) servers
+- [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) ★1179, merged [#3478](https://github.com/TensorBlock/awesome-mcp-servers/pull/3478), [#3479](https://github.com/TensorBlock/awesome-mcp-servers/pull/3479), [#3480](https://github.com/TensorBlock/awesome-mcp-servers/pull/3480): A comprehensive collection of Model Context Protocol (MCP) servers
 - [ahmet/awesome-web3](https://github.com/ahmet/awesome-web3) ★906, merged [#832](https://github.com/ahmet/awesome-web3/pull/832): A curated list of awesome Web3 resources, libraries, tools and more.
-- [xai-org/xai-cookbook](https://github.com/xai-org/xai-cookbook) ★674, merged [#25](https://github.com/xai-org/xai-cookbook/pull/25): A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs.
+- [xai-org/xai-cookbook](https://github.com/xai-org/xai-cookbook) ★686, merged [#25](https://github.com/xai-org/xai-cookbook/pull/25): A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs.
 - [Merit-Systems/x402scan](https://github.com/Merit-Systems/x402scan) ★405, merged [#1032](https://github.com/Merit-Systems/x402scan/pull/1032): x402 Ecosystem Explorer
 - [jup-ag/token-list](https://github.com/jup-ag/token-list) ★286, merged [#4709](https://github.com/jup-ag/token-list/pull/4709)
 - [hridaydutta123/awesome-twitter-tools](https://github.com/hridaydutta123/awesome-twitter-tools) ★263, merged [#59](https://github.com/hridaydutta123/awesome-twitter-tools/pull/59): A curated list of awesome twitter tools
 - [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) ★120, merged [#197](https://github.com/mcpHQ/awesome-mcp-servers/pull/197), [#198](https://github.com/mcpHQ/awesome-mcp-servers/pull/198): A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP...
+- [basecamp/bc-integrations](https://github.com/basecamp/bc-integrations) ★103, merged [#309](https://github.com/basecamp/bc-integrations/pull/309)
 - [Sperax/bnb-chain-toolkit](https://github.com/Sperax/bnb-chain-toolkit) ★40, merged [#7](https://github.com/Sperax/bnb-chain-toolkit/pull/7), [#8](https://github.com/Sperax/bnb-chain-toolkit/pull/8), [#9](https://github.com/Sperax/bnb-chain-toolkit/pull/9): A modular toolkit for building, deploying, and interacting with smart contracts on BNB Chain. Includes utilities for BEP-20 tokens, DeFi...
 - [Sperax/USDs-x402-facilitator](https://github.com/Sperax/USDs-x402-facilitator) ★14, merged [#1](https://github.com/Sperax/USDs-x402-facilitator/pull/1), [#5](https://github.com/Sperax/USDs-x402-facilitator/pull/5), [#6](https://github.com/Sperax/USDs-x402-facilitator/pull/6), [#7](https://github.com/Sperax/USDs-x402-facilitator/pull/7), [#8](https://github.com/Sperax/USDs-x402-facilitator/pull/8), [#9](https://github.com/Sperax/USDs-x402-facilitator/pull/9), [#10](https://github.com/Sperax/USDs-x402-facilitator/pull/10): x402 payment facilitator: verifies and settles EIP-3009 USDC micropayments on Base, Arbitrum, and Ethereum.
 - [Sperax/sperax-skills](https://github.com/Sperax/sperax-skills) ★8, merged [#1](https://github.com/Sperax/sperax-skills/pull/1), [#2](https://github.com/Sperax/sperax-skills/pull/2): Open-source AI agent skills for DeFi, MCP servers, Web3 tooling, and the Sperax ecosystem. Skills teaching agents crypto trading, yield...
