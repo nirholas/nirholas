@@ -30,7 +30,7 @@
 			"claude-code-plugin"
 		],
 		"language": "HTML",
-		"stars": 670,
+		"stars": 671,
 		"homepage": "https://xactions.app/features"
 	},
 	{
@@ -48,7 +48,7 @@
 			"sentiment"
 		],
 		"language": "TypeScript",
-		"stars": 334,
+		"stars": 335,
 		"homepage": "https://cryptocurrency.cv"
 	},
 	{
@@ -66,7 +66,7 @@
 			"claude-code-plugin"
 		],
 		"language": "JavaScript",
-		"stars": 286,
+		"stars": 287,
 		"homepage": "https://three.ws"
 	},
 	{
@@ -519,6 +519,24 @@
 		"homepage": "https://pumpk.it"
 	},
 	{
+		"name": "scrape-smart-wallets",
+		"url": "https://github.com/nirholas/scrape-smart-wallets",
+		"description": "Browser console scripts that extract smart money wallets, KOL wallets, token rankings and DEX trades from gmgn.ai.",
+		"topics": [
+			"javascript",
+			"browser-scripts",
+			"gmgn",
+			"scraper",
+			"smart-money",
+			"solana",
+			"wallet-tracking",
+			"web-scraping"
+		],
+		"language": "JavaScript",
+		"stars": 24,
+		"homepage": null
+	},
+	{
 		"name": "visualize-web3-realtime",
 		"url": "https://github.com/nirholas/visualize-web3-realtime",
 		"description": "Real-time 3D network visualizer for streaming transactions, with a Next.js app and the embeddable Swarming graph.",
@@ -588,24 +606,6 @@
 		"language": "Shell",
 		"stars": 23,
 		"homepage": "https://github.com/nirholas/gitpretty"
-	},
-	{
-		"name": "scrape-smart-wallets",
-		"url": "https://github.com/nirholas/scrape-smart-wallets",
-		"description": "Browser console scripts that extract smart money wallets, KOL wallets, token rankings and DEX trades from gmgn.ai.",
-		"topics": [
-			"javascript",
-			"browser-scripts",
-			"gmgn",
-			"scraper",
-			"smart-money",
-			"solana",
-			"wallet-tracking",
-			"web-scraping"
-		],
-		"language": "JavaScript",
-		"stars": 23,
-		"homepage": null
 	},
 	{
 		"name": "analyze-ethereum-address",
@@ -7282,6 +7282,23 @@
 		"homepage": "https://repocard.xyz"
 	},
 	{
+		"name": "three-ws-3d-skills",
+		"url": "https://github.com/nirholas/three-ws-3d-skills",
+		"description": "Claude Code skills for text-to-3D: textured GLB models, rigged avatars, auto-rigging and 3D asset search.",
+		"topics": [
+			"agent-skills",
+			"claude-code-plugin",
+			"glb",
+			"rigging",
+			"text-to-3d",
+			"threejs",
+			"3d-avatar"
+		],
+		"language": null,
+		"stars": 1,
+		"homepage": "https://three.ws/forge"
+	},
+	{
 		"name": "three-ws-cursor-plugin",
 		"url": "https://github.com/nirholas/three-ws-cursor-plugin",
 		"description": "three.ws plugin for Cursor: free text-to-3D models, rigged avatars, auto-rigging and a CC0 3D asset catalog through a hosted MCP server. Generate GLB files from a prompt inside the Cursor agent.",
@@ -7310,23 +7327,6 @@
 		"language": null,
 		"stars": 1,
 		"homepage": "https://three.ws/docs/mcp"
-	},
-	{
-		"name": "three-ws-3d-skills",
-		"url": "https://github.com/nirholas/three-ws-3d-skills",
-		"description": "Claude Code skills for text-to-3D: textured GLB models, rigged avatars, auto-rigging and 3D asset search.",
-		"topics": [
-			"agent-skills",
-			"claude-code-plugin",
-			"glb",
-			"rigging",
-			"text-to-3d",
-			"threejs",
-			"3d-avatar"
-		],
-		"language": null,
-		"stars": 0,
-		"homepage": "https://three.ws/forge"
 	},
 	{
 		"name": "three-ws-home-assistant",
