@@ -62,7 +62,7 @@ Repositories owned by others where nirholas has merged pull requests:
 
 <p align="center"><a href="https://www.star-history.com/nirholas"><img alt="GitHub Top Committer 2026, global rank" src="https://api.star-history.com/badge?user=nirholas&year=2026" height="64"/></a></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="411 repositories, 11452 stars" src="./assets/stats-light.svg" width="100%"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg"/><img alt="411 repositories, 11457 stars" src="./assets/stats-light.svg" width="100%"/></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/planet-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/planet-light.svg"/><img alt="A rotating 3D planet with one point per repository, sized by stars and colored by section" src="./assets/planet-light.svg" width="100%"/></picture></p>
 
@@ -81,9 +81,9 @@ Today I ship in public: AI agents, MCP servers, 3D, on-chain tooling and the dev
 ## Start here
 
 - [fresh-start](https://github.com/nirholas/fresh-start) ★6225: Record of the former nirholas/claude-code mirror: the DMCA, the leak timeline and the x402 correction. No Anthropic code
-- [XActions](https://github.com/nirholas/XActions) ★671: X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.
+- [XActions](https://github.com/nirholas/XActions) ★672: X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.
 - [cryptocurrency.cv](https://github.com/nirholas/cryptocurrency.cv) ★335: Free crypto news API aggregating 300+ sources with REST, RSS, search, sentiment and an MCP server.
-- [three.ws](https://github.com/nirholas/three.ws) ★287: Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed.
+- [three.ws](https://github.com/nirholas/three.ws) ★289: Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed.
 - [pump-fun-sdk](https://github.com/nirholas/pump-fun-sdk) ★152: TypeScript SDK, pump CLI and MCP server for the Pump protocol on Solana: bonding curves, AMM pools and creator fees.
 - [PAI](https://github.com/nirholas/PAI) ★125: Bootable Debian 12 live USB that runs Ollama locally for a private, offline AI desktop on x86_64 and ARM64.
 
@@ -102,7 +102,7 @@ Every chart below is rendered from the live GitHub listing each time the catalog
 
 ## How I build
 
-Pulled from the GitHub API on November 30, 2026. Commit counts and streaks include private repositories as counts only. Lines and hours come from public repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
+Pulled from the GitHub API on December 1, 2026. Commit counts and streaks include private repositories as counts only. Lines and hours come from public repositories, with any commit over 20,000 changed lines left out as a bulk import. Hours are not a stopwatch: a day counts each clock hour (UTC) in which at least one commit landed, so it cannot pass 24.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/activity-volume-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/activity-volume-light.svg"/><img alt="Commits, lines added and lines removed over the last 12 months" src="./assets/activity-volume-light.svg" width="100%"/></picture>
 
@@ -119,8 +119,8 @@ Pulled from the GitHub API on November 30, 2026. Commit counts and streaks inclu
 - Busiest day: January 26, 2026 with 5,417 commits.
 - Biggest day for lines: August 7, 2026 with 775,578 lines changed.
 - Most hours with a push in one day: 24 on January 9, 2026.
-- Last 30 days: 6,692 commits, 1,861,349 lines added and 480,444 removed, pushes in 185 separate hours on 29 active days.
-- Current streak: 41 days. Longest: 127 days, ending August 30, 2026.
+- Last 30 days: 6,665 commits, 1,847,493 lines added and 472,628 removed, pushes in 182 separate hours on 29 active days.
+- Current streak: 42 days. Longest: 127 days, ending August 30, 2026.
 
 | Where the lines went | Commits | Added | Removed |
 |---|---:|---:|---:|
@@ -140,17 +140,17 @@ Pulled from the GitHub API on November 30, 2026. Commit counts and streaks inclu
 <details open>
 <summary>16 repositories</summary>
 
-- [public-apis/public-apis](https://github.com/public-apis/public-apis) ★502153, merged [#7903](https://github.com/public-apis/public-apis/pull/7903): A collective list of free APIs
-- [x402-foundation/x402](https://github.com/x402-foundation/x402) ★6844, merged [#3514](https://github.com/x402-foundation/x402/pull/3514), [#4346](https://github.com/x402-foundation/x402/pull/4346): A payments protocol for the internet. Built on HTTP.
-- [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) ★2978, merged [#740](https://github.com/slavakurilyak/awesome-ai-agents/pull/740): Awesome list of 300+ agentic AI resources
+- [public-apis/public-apis](https://github.com/public-apis/public-apis) ★502336, merged [#7903](https://github.com/public-apis/public-apis/pull/7903): A collective list of free APIs
+- [x402-foundation/x402](https://github.com/x402-foundation/x402) ★6845, merged [#3514](https://github.com/x402-foundation/x402/pull/3514), [#4346](https://github.com/x402-foundation/x402/pull/4346): A payments protocol for the internet. Built on HTTP.
+- [slavakurilyak/awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) ★2985, merged [#740](https://github.com/slavakurilyak/awesome-ai-agents/pull/740): Awesome list of 300+ agentic AI resources
 - [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) ★1280, merged [#583](https://github.com/Jenqyang/Awesome-AI-Agents/pull/583): A collection of autonomous agents 🤖️ powered by LLM.
-- [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) ★1181, merged [#3478](https://github.com/TensorBlock/awesome-mcp-servers/pull/3478), [#3479](https://github.com/TensorBlock/awesome-mcp-servers/pull/3479), [#3480](https://github.com/TensorBlock/awesome-mcp-servers/pull/3480): A comprehensive collection of Model Context Protocol (MCP) servers
+- [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) ★1193, merged [#3478](https://github.com/TensorBlock/awesome-mcp-servers/pull/3478), [#3479](https://github.com/TensorBlock/awesome-mcp-servers/pull/3479), [#3480](https://github.com/TensorBlock/awesome-mcp-servers/pull/3480): A comprehensive collection of Model Context Protocol (MCP) servers
 - [ahmet/awesome-web3](https://github.com/ahmet/awesome-web3) ★906, merged [#832](https://github.com/ahmet/awesome-web3/pull/832): A curated list of awesome Web3 resources, libraries, tools and more.
-- [xai-org/xai-cookbook](https://github.com/xai-org/xai-cookbook) ★698, merged [#25](https://github.com/xai-org/xai-cookbook/pull/25): A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs.
+- [xai-org/xai-cookbook](https://github.com/xai-org/xai-cookbook) ★703, merged [#25](https://github.com/xai-org/xai-cookbook/pull/25): A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs.
 - [Merit-Systems/x402scan](https://github.com/Merit-Systems/x402scan) ★405, merged [#1032](https://github.com/Merit-Systems/x402scan/pull/1032): x402 Ecosystem Explorer
 - [jup-ag/token-list](https://github.com/jup-ag/token-list) ★286, merged [#4709](https://github.com/jup-ag/token-list/pull/4709)
 - [hridaydutta123/awesome-twitter-tools](https://github.com/hridaydutta123/awesome-twitter-tools) ★263, merged [#59](https://github.com/hridaydutta123/awesome-twitter-tools/pull/59): A curated list of awesome twitter tools
-- [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) ★123, merged [#197](https://github.com/mcpHQ/awesome-mcp-servers/pull/197), [#198](https://github.com/mcpHQ/awesome-mcp-servers/pull/198): A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP...
+- [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers) ★124, merged [#197](https://github.com/mcpHQ/awesome-mcp-servers/pull/197), [#198](https://github.com/mcpHQ/awesome-mcp-servers/pull/198): A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sources, and services. Explore MCP...
 - [basecamp/bc-integrations](https://github.com/basecamp/bc-integrations) ★103, merged [#309](https://github.com/basecamp/bc-integrations/pull/309)
 - [Sperax/bnb-chain-toolkit](https://github.com/Sperax/bnb-chain-toolkit) ★40, merged [#7](https://github.com/Sperax/bnb-chain-toolkit/pull/7), [#8](https://github.com/Sperax/bnb-chain-toolkit/pull/8), [#9](https://github.com/Sperax/bnb-chain-toolkit/pull/9): A modular toolkit for building, deploying, and interacting with smart contracts on BNB Chain. Includes utilities for BEP-20 tokens, DeFi...
 - [Sperax/USDs-x402-facilitator](https://github.com/Sperax/USDs-x402-facilitator) ★14, merged [#1](https://github.com/Sperax/USDs-x402-facilitator/pull/1), [#5](https://github.com/Sperax/USDs-x402-facilitator/pull/5), [#6](https://github.com/Sperax/USDs-x402-facilitator/pull/6), [#7](https://github.com/Sperax/USDs-x402-facilitator/pull/7), [#8](https://github.com/Sperax/USDs-x402-facilitator/pull/8), [#9](https://github.com/Sperax/USDs-x402-facilitator/pull/9), [#10](https://github.com/Sperax/USDs-x402-facilitator/pull/10): x402 payment facilitator: verifies and settles EIP-3009 USDC micropayments on Base, Arbitrum, and Ethereum.
@@ -211,7 +211,7 @@ Pay-per-call APIs and the clients, gates and facilitators that let agents buy.
 <details open>
 <summary>84 repositories</summary>
 
-- [three.ws](https://github.com/nirholas/three.ws) ★287: Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed.
+- [three.ws](https://github.com/nirholas/three.ws) ★289: Give your AI agent a 3D body: rigged GLB avatars from text or a photo, an LLM brain, a Solana wallet, a one-tag embed.
 - [agenti](https://github.com/nirholas/agenti) ★84: MCP server and SDK that give AI agents wallets, x402 payments, market data and Solana tools.
 - [universal-crypto-mcp](https://github.com/nirholas/universal-crypto-mcp) ★44: MCP server with hundreds of tools for EVM chains: balances, gas, price feeds, wallets, DeFi and x402 payments.
 - [x402-deploy](https://github.com/nirholas/x402-deploy) ★26: CLI that turns any API or MCP server into a paid x402 service with pricing, deployment and earnings dashboard.
@@ -305,7 +305,7 @@ Model Context Protocol servers that give any MCP client new abilities.
 <details>
 <summary>81 repositories</summary>
 
-- [XActions](https://github.com/nirholas/XActions) ★671: X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.
+- [XActions](https://github.com/nirholas/XActions) ★672: X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.
 - [cryptocurrency.cv](https://github.com/nirholas/cryptocurrency.cv) ★335: Free crypto news API aggregating 300+ sources with REST, RSS, search, sentiment and an MCP server.
 - [pump-fun-sdk](https://github.com/nirholas/pump-fun-sdk) ★152: TypeScript SDK, pump CLI and MCP server for the Pump protocol on Solana: bonding curves, AMM pools and creator fees.
 - [extract-llms-docs](https://github.com/nirholas/extract-llms-docs) ★35: Extract llms.txt documentation from any docs site for AI agents, with an MCP server and a Next.js web app.
@@ -355,12 +355,12 @@ Model Context Protocol servers that give any MCP client new abilities.
 - [papertrade-explorer](https://github.com/nirholas/papertrade-explorer) ★7: Block-explorer-style site and read-only MCP server for Papertrade wallets, positions and leaderboards on HyperEVM.
 - [promptpad](https://github.com/nirholas/promptpad) ★7: Launch a token from a prompt: Claude MCP connector and launchpad on Robinhood Chain and Solana with a bonding curve.
 - [solana-vanity](https://github.com/nirholas/solana-vanity) ★7: Solana vanity address generator: WASM Ed25519 grinding, exact Base58 odds, proof-of-grind certificates, split-key.
+- [three-ws-portal](https://github.com/nirholas/three-ws-portal) ★7: Turn any website into a walkable 3D world: layout in JS, a Portal API client, a CLI and an MCP server.
 - [herald-mcp](https://github.com/nirholas/herald-mcp) ★6: MCP server that lets an agent tell its human something in person via a 3D character on their open browser tab.
 - [home-bridge](https://github.com/nirholas/home-bridge) ★6: Connect an agent to a real Home Assistant instance: live state, gated service calls, a room graph, scene intents.
 - [home-mcp](https://github.com/nirholas/home-mcp) ★6: MCP server for safe control of a real Home Assistant house, with a gate that refuses anything that opens it.
 - [papertrade-alerts](https://github.com/nirholas/papertrade-alerts) ★6: Self-hostable Papertrade alerts to Telegram, Discord and signed webhooks for liquidation risk. Cloudflare Worker.
 - [papertrade-liquidations](https://github.com/nirholas/papertrade-liquidations) ★6: Live Papertrade liquidation map, heatmap and closest-to-bust feed with a JSON API and read-only MCP server.
-- [three-ws-portal](https://github.com/nirholas/three-ws-portal) ★6: Turn any website into a walkable 3D world: layout in JS, a Portal API client, a CLI and an MCP server.
 - [assistant-mcp](https://github.com/nirholas/assistant-mcp) ★5: MCP server that generates a paste-ready embed for a floating 3D avatar chatbot on any website. Offline, no key.
 - [blender-mcp](https://github.com/nirholas/blender-mcp) ★5: Headless Blender MCP server: inspect, convert, optimize, render and script 3D files, or generate a model from text.
 - [concierge-mcp](https://github.com/nirholas/concierge-mcp) ★5: MCP server that answers questions grounded in a web page and generates embed code for a 3D-avatar chat widget.
@@ -464,7 +464,7 @@ Wallets, SDKs, claims, vanity addresses and launch tooling on Solana.
 <details>
 <summary>21 repositories</summary>
 
-- [pump-swap-sdk](https://github.com/nirholas/pump-swap-sdk) ★36: TypeScript SDK for the PumpSwap AMM on Solana: swap quotes, swap and liquidity instructions, fees and multi-hop routes.
+- [pump-swap-sdk](https://github.com/nirholas/pump-swap-sdk) ★37: TypeScript SDK for the PumpSwap AMM on Solana: swap quotes, swap and liquidity instructions, fees and multi-hop routes.
 - [pumpkit](https://github.com/nirholas/pumpkit) ★24: Open-source TypeScript framework for PumpFun Telegram bots on Solana: claim, launch, graduation and whale monitors.
 - [scrape-smart-wallets](https://github.com/nirholas/scrape-smart-wallets) ★24: Browser console scripts that extract smart money wallets, KOL wallets, token rankings and DEX trades from gmgn.ai.
 - [solana-launchpad-ui](https://github.com/nirholas/solana-launchpad-ui) ★21: Static token launchpad UI template in the style of pump.fun: dark theme, bonding curve chart and trading panel.
@@ -669,4 +669,4 @@ If something here helped you, a star takes one click and tells the next person i
 
 Coding agents and LLM tooling can read this profile directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt) and [repos.json](./repos.json).
 
-<p align="center"><sub>Catalog and charts regenerated from the live GitHub listing: 411 repositories, 11452 stars.</sub></p>
+<p align="center"><sub>Catalog and charts regenerated from the live GitHub listing: 411 repositories, 11457 stars.</sub></p>

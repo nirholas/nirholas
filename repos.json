@@ -30,7 +30,7 @@
 			"claude-code-plugin"
 		],
 		"language": "HTML",
-		"stars": 671,
+		"stars": 672,
 		"homepage": "https://xactions.app/features"
 	},
 	{
@@ -66,7 +66,7 @@
 			"claude-code-plugin"
 		],
 		"language": "JavaScript",
-		"stars": 287,
+		"stars": 289,
 		"homepage": "https://three.ws"
 	},
 	{
@@ -192,7 +192,7 @@
 			"solana"
 		],
 		"language": "TypeScript",
-		"stars": 36,
+		"stars": 37,
 		"homepage": "https://sdk.pumpk.it/"
 	},
 	{
@@ -4068,6 +4068,24 @@
 		"homepage": "https://step-curve.pages.dev"
 	},
 	{
+		"name": "three-ws-portal",
+		"url": "https://github.com/nirholas/three-ws-portal",
+		"description": "Turn any website into a walkable 3D world: layout in JS, a Portal API client, a CLI and an MCP server.",
+		"topics": [
+			"3d",
+			"crawler",
+			"glb",
+			"gltf",
+			"model-context-protocol",
+			"three-ws",
+			"claude-code-plugin",
+			"mcp-server"
+		],
+		"language": "JavaScript",
+		"stars": 7,
+		"homepage": "https://nirholas.github.io/three-ws-portal/"
+	},
+	{
 		"name": "threews-agent-starter",
 		"url": "https://github.com/nirholas/threews-agent-starter",
 		"description": "Codespaces-ready starter that puts a live animated three.ws 3D agent on a web page with the agent-3d component.",
@@ -4639,24 +4657,6 @@
 		"language": "JavaScript",
 		"stars": 6,
 		"homepage": "https://nirholas.github.io/three-ws-knock/"
-	},
-	{
-		"name": "three-ws-portal",
-		"url": "https://github.com/nirholas/three-ws-portal",
-		"description": "Turn any website into a walkable 3D world: layout in JS, a Portal API client, a CLI and an MCP server.",
-		"topics": [
-			"3d",
-			"crawler",
-			"glb",
-			"gltf",
-			"model-context-protocol",
-			"three-ws",
-			"claude-code-plugin",
-			"mcp-server"
-		],
-		"language": "JavaScript",
-		"stars": 6,
-		"homepage": "https://nirholas.github.io/three-ws-portal/"
 	},
 	{
 		"name": "three-ws-render",

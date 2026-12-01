@@ -7,36 +7,37 @@
 <line x1="62" y1="169.1" x2="876" y2="169.1" stroke="#d1d9e0" stroke-opacity="0.5"/><text x="54" y="173.1" fill="#818b98" font-size="11" text-anchor="end">500k</text>
 <line x1="62" y1="142.3" x2="876" y2="142.3" stroke="#d1d9e0" stroke-opacity="0.5"/><text x="54" y="146.3" fill="#818b98" font-size="11" text-anchor="end">1M</text>
 <line x1="62" y1="115.4" x2="876" y2="115.4" stroke="#d1d9e0" stroke-opacity="0.5"/><text x="54" y="119.4" fill="#818b98" font-size="11" text-anchor="end">1.5M</text>
-<text x="93.4" y="290" fill="#818b98" font-size="11" text-anchor="middle">Nov 25</text>
-<text x="281.2" y="290" fill="#818b98" font-size="11" text-anchor="middle">Feb 26</text>
-<text x="469.1" y="290" fill="#818b98" font-size="11" text-anchor="middle">May 26</text>
-<text x="656.8" y="290" fill="#818b98" font-size="11" text-anchor="middle">Aug 26</text>
-<text x="844.8" y="290" fill="#818b98" font-size="11" text-anchor="middle">Nov 26</text>
+<text x="91.1" y="290" fill="#818b98" font-size="11" text-anchor="middle">Nov 25</text>
+<text x="265.6" y="290" fill="#818b98" font-size="11" text-anchor="middle">Feb 26</text>
+<text x="440" y="290" fill="#818b98" font-size="11" text-anchor="middle">May 26</text>
+<text x="614.4" y="290" fill="#818b98" font-size="11" text-anchor="middle">Aug 26</text>
+<text x="788.9" y="290" fill="#818b98" font-size="11" text-anchor="middle">Nov 26</text>
+<text x="847" y="290" fill="#818b98" font-size="11" text-anchor="middle">Dec 26</text>
 <line x1="62" y1="196" x2="876" y2="196" stroke="#818b98"/>
-<rect class="b" style="animation-delay:0.05s;transform-origin:156px 196px" x="133.4" y="191.6" width="45.1" height="4.4" rx="2" fill="#1baf7a"><title>Dec 25: 81,601 added, 19,743 removed, 93 commits</title></rect>
-<rect class="b" style="animation-delay:0.05s;transform-origin:156px 196px" x="133.4" y="196" width="45.1" height="1.1" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.1s;transform-origin:218.6px 196px" x="196" y="106.8" width="45.1" height="89.2" rx="2" fill="#1baf7a"><title>Jan 26: 1,659,639 added, 125,417 removed, 6,816 commits</title></rect>
-<rect class="b" style="animation-delay:0.1s;transform-origin:218.6px 196px" x="196" y="196" width="45.1" height="6.7" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.15s;transform-origin:281.2px 196px" x="258.6" y="174.1" width="45.1" height="21.9" rx="2" fill="#1baf7a"><title>Feb 26: 407,841 added, 58,752 removed, 670 commits</title></rect>
-<rect class="b" style="animation-delay:0.15s;transform-origin:281.2px 196px" x="258.6" y="196" width="45.1" height="3.2" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.2s;transform-origin:343.8px 196px" x="321.2" y="151.5" width="45.1" height="44.5" rx="2" fill="#1baf7a"><title>Mar 26: 828,929 added, 155,088 removed, 4,311 commits</title></rect>
-<rect class="b" style="animation-delay:0.2s;transform-origin:343.8px 196px" x="321.2" y="196" width="45.1" height="8.3" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.25s;transform-origin:406.4px 196px" x="383.8" y="135.8" width="45.1" height="60.2" rx="2" fill="#1baf7a"><title>Apr 26: 1,119,813 added, 285,708 removed, 2,180 commits</title></rect>
-<rect class="b" style="animation-delay:0.25s;transform-origin:406.4px 196px" x="383.8" y="196" width="45.1" height="15.3" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.3s;transform-origin:469.1px 196px" x="446.5" y="150.8" width="45.1" height="45.2" rx="2" fill="#1baf7a"><title>May 26: 841,593 added, 198,954 removed, 1,191 commits</title></rect>
-<rect class="b" style="animation-delay:0.3s;transform-origin:469.1px 196px" x="446.5" y="196" width="45.1" height="10.7" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.35s;transform-origin:531.7px 196px" x="509.1" y="134.4" width="45.1" height="61.6" rx="2" fill="#1baf7a"><title>Jun 26: 1,146,189 added, 306,178 removed, 1,314 commits</title></rect>
-<rect class="b" style="animation-delay:0.35s;transform-origin:531.7px 196px" x="509.1" y="196" width="45.1" height="16.4" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.4s;transform-origin:594.3px 196px" x="571.7" y="140.3" width="45.1" height="55.7" rx="2" fill="#1baf7a"><title>Jul 26: 1,037,469 added, 260,052 removed, 1,647 commits</title></rect>
-<rect class="b" style="animation-delay:0.4s;transform-origin:594.3px 196px" x="571.7" y="196" width="45.1" height="14" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.45s;transform-origin:656.8px 196px" x="634.3" y="100" width="45.1" height="96" rx="2" fill="#1baf7a"><title>Aug 26: 1,785,968 added, 337,977 removed, 3,730 commits</title></rect>
-<rect class="b" style="animation-delay:0.45s;transform-origin:656.8px 196px" x="634.3" y="196" width="45.1" height="18.2" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.5s;transform-origin:719.4px 196px" x="696.9" y="140.3" width="45.1" height="55.7" rx="2" fill="#1baf7a"><title>Sep 26: 1,036,377 added, 226,787 removed, 2,952 commits</title></rect>
-<rect class="b" style="animation-delay:0.5s;transform-origin:719.4px 196px" x="696.9" y="196" width="45.1" height="12.2" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.55s;transform-origin:782.1px 196px" x="759.5" y="128.2" width="45.1" height="67.8" rx="2" fill="#1baf7a"><title>Oct 26: 1,261,293 added, 294,385 removed, 3,110 commits</title></rect>
-<rect class="b" style="animation-delay:0.55s;transform-origin:782.1px 196px" x="759.5" y="196" width="45.1" height="15.8" rx="2" fill="#eb6834"/>
-<rect class="b" style="animation-delay:0.6s;transform-origin:844.8px 196px" x="822.2" y="96" width="45.1" height="100" rx="2" fill="#1baf7a"><title>Nov 26: 1,861,349 added, 480,444 removed, 5,784 commits</title></rect>
-<rect class="b" style="animation-delay:0.6s;transform-origin:844.8px 196px" x="822.2" y="196" width="45.1" height="25.8" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.05s;transform-origin:149.3px 196px" x="128.3" y="191.6" width="41.9" height="4.4" rx="2" fill="#1baf7a"><title>Dec 25: 81,601 added, 19,743 removed, 93 commits</title></rect>
+<rect class="b" style="animation-delay:0.05s;transform-origin:149.3px 196px" x="128.3" y="196" width="41.9" height="1.1" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.1s;transform-origin:207.4px 196px" x="186.4" y="106.8" width="41.9" height="89.2" rx="2" fill="#1baf7a"><title>Jan 26: 1,659,639 added, 125,417 removed, 6,816 commits</title></rect>
+<rect class="b" style="animation-delay:0.1s;transform-origin:207.4px 196px" x="186.4" y="196" width="41.9" height="6.7" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.15s;transform-origin:265.6px 196px" x="244.6" y="174.1" width="41.9" height="21.9" rx="2" fill="#1baf7a"><title>Feb 26: 407,841 added, 58,752 removed, 670 commits</title></rect>
+<rect class="b" style="animation-delay:0.15s;transform-origin:265.6px 196px" x="244.6" y="196" width="41.9" height="3.2" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.2s;transform-origin:323.7px 196px" x="302.7" y="151.5" width="41.9" height="44.5" rx="2" fill="#1baf7a"><title>Mar 26: 828,929 added, 155,088 removed, 4,311 commits</title></rect>
+<rect class="b" style="animation-delay:0.2s;transform-origin:323.7px 196px" x="302.7" y="196" width="41.9" height="8.3" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.25s;transform-origin:381.8px 196px" x="360.9" y="135.8" width="41.9" height="60.2" rx="2" fill="#1baf7a"><title>Apr 26: 1,119,813 added, 285,708 removed, 2,180 commits</title></rect>
+<rect class="b" style="animation-delay:0.25s;transform-origin:381.8px 196px" x="360.9" y="196" width="41.9" height="15.3" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.3s;transform-origin:440px 196px" x="419" y="150.8" width="41.9" height="45.2" rx="2" fill="#1baf7a"><title>May 26: 841,593 added, 198,954 removed, 1,191 commits</title></rect>
+<rect class="b" style="animation-delay:0.3s;transform-origin:440px 196px" x="419" y="196" width="41.9" height="10.7" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.35s;transform-origin:498.1px 196px" x="477.1" y="134.4" width="41.9" height="61.6" rx="2" fill="#1baf7a"><title>Jun 26: 1,146,189 added, 306,178 removed, 1,314 commits</title></rect>
+<rect class="b" style="animation-delay:0.35s;transform-origin:498.1px 196px" x="477.1" y="196" width="41.9" height="16.4" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.4s;transform-origin:556.3px 196px" x="535.3" y="140.3" width="41.9" height="55.7" rx="2" fill="#1baf7a"><title>Jul 26: 1,037,469 added, 260,052 removed, 1,647 commits</title></rect>
+<rect class="b" style="animation-delay:0.4s;transform-origin:556.3px 196px" x="535.3" y="196" width="41.9" height="14" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.45s;transform-origin:614.4px 196px" x="593.4" y="100" width="41.9" height="96" rx="2" fill="#1baf7a"><title>Aug 26: 1,785,968 added, 337,977 removed, 3,730 commits</title></rect>
+<rect class="b" style="animation-delay:0.45s;transform-origin:614.4px 196px" x="593.4" y="196" width="41.9" height="18.2" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.5s;transform-origin:672.6px 196px" x="651.6" y="140.3" width="41.9" height="55.7" rx="2" fill="#1baf7a"><title>Sep 26: 1,036,377 added, 226,787 removed, 2,952 commits</title></rect>
+<rect class="b" style="animation-delay:0.5s;transform-origin:672.6px 196px" x="651.6" y="196" width="41.9" height="12.2" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.55s;transform-origin:730.7px 196px" x="709.7" y="128.2" width="41.9" height="67.8" rx="2" fill="#1baf7a"><title>Oct 26: 1,261,293 added, 294,385 removed, 3,110 commits</title></rect>
+<rect class="b" style="animation-delay:0.55s;transform-origin:730.7px 196px" x="709.7" y="196" width="41.9" height="15.8" rx="2" fill="#eb6834"/>
+<rect class="b" style="animation-delay:0.6s;transform-origin:788.9px 196px" x="767.9" y="96" width="41.9" height="100" rx="2" fill="#1baf7a"><title>Nov 26: 1,861,349 added, 480,444 removed, 5,784 commits</title></rect>
+<rect class="b" style="animation-delay:0.6s;transform-origin:788.9px 196px" x="767.9" y="196" width="41.9" height="25.8" rx="2" fill="#eb6834"/>
 <rect x="726" y="62" width="10" height="10" rx="2" fill="#1baf7a"/><text x="742" y="71" fill="#59636e" font-size="11.5">added</text>
 <rect x="800" y="62" width="10" height="10" rx="2" fill="#eb6834"/><text x="816" y="71" fill="#59636e" font-size="11.5">removed</text>
 </svg>
