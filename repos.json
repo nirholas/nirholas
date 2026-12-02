@@ -30,7 +30,7 @@
 			"claude-code-plugin"
 		],
 		"language": "HTML",
-		"stars": 672,
+		"stars": 675,
 		"homepage": "https://xactions.app/features"
 	},
 	{
@@ -102,7 +102,7 @@
 			"live-usb"
 		],
 		"language": "Shell",
-		"stars": 125,
+		"stars": 126,
 		"homepage": "https://pai.direct"
 	},
 	{
@@ -1084,6 +1084,24 @@
 		"homepage": "https://nirholas.github.io/3D-AR-Studio/"
 	},
 	{
+		"name": "papertrade-sdk",
+		"url": "https://github.com/nirholas/papertrade-sdk",
+		"description": "Unofficial TypeScript SDK and read-only MCP server for Papertrade, the 1000x perps exchange on HyperEVM.",
+		"topics": [
+			"eip-712",
+			"hyperevm",
+			"hyperliquid",
+			"papertrade",
+			"perps",
+			"typescript",
+			"claude-code-plugin",
+			"mcp-server"
+		],
+		"language": "TypeScript",
+		"stars": 11,
+		"homepage": "https://papertrade-sdk.pages.dev"
+	},
+	{
 		"name": "robinhood-chain-kit",
 		"url": "https://github.com/nirholas/robinhood-chain-kit",
 		"description": "hoodkit: streams, caching, multicall batching, a SQLite indexer and strategy tools for Robinhood Chain bots.",
@@ -1261,24 +1279,6 @@
 		"language": "JavaScript",
 		"stars": 10,
 		"homepage": "https://nirholas.github.io/intel-mcp/"
-	},
-	{
-		"name": "papertrade-sdk",
-		"url": "https://github.com/nirholas/papertrade-sdk",
-		"description": "Unofficial TypeScript SDK and read-only MCP server for Papertrade, the 1000x perps exchange on HyperEVM.",
-		"topics": [
-			"eip-712",
-			"hyperevm",
-			"hyperliquid",
-			"papertrade",
-			"perps",
-			"typescript",
-			"claude-code-plugin",
-			"mcp-server"
-		],
-		"language": "TypeScript",
-		"stars": 10,
-		"homepage": "https://papertrade-sdk.pages.dev"
 	},
 	{
 		"name": "pumpfun-rust-client",
@@ -2299,6 +2299,23 @@
 		"language": "Solidity",
 		"stars": 8,
 		"homepage": "https://three.ws"
+	},
+	{
+		"name": "motion",
+		"url": "https://github.com/nirholas/motion",
+		"description": "Text and Motion Score to full-body humanoid three.js AnimationClip using IK and balance, with zero dependencies.",
+		"topics": [
+			"3d",
+			"ai-agents",
+			"animation",
+			"humanoid",
+			"inverse-kinematics",
+			"text-to-motion",
+			"threejs"
+		],
+		"language": "JavaScript",
+		"stars": 8,
+		"homepage": "https://nirholas.github.io/motion/"
 	},
 	{
 		"name": "pulse",
@@ -3800,23 +3817,6 @@
 		"language": "Solidity",
 		"stars": 7,
 		"homepage": "https://markout-fee.pages.dev"
-	},
-	{
-		"name": "motion",
-		"url": "https://github.com/nirholas/motion",
-		"description": "Text and Motion Score to full-body humanoid three.js AnimationClip using IK and balance, with zero dependencies.",
-		"topics": [
-			"3d",
-			"ai-agents",
-			"animation",
-			"humanoid",
-			"inverse-kinematics",
-			"text-to-motion",
-			"threejs"
-		],
-		"language": "JavaScript",
-		"stars": 7,
-		"homepage": "https://nirholas.github.io/motion/"
 	},
 	{
 		"name": "oracle-band",
@@ -7228,28 +7228,6 @@
 		"language": "JavaScript",
 		"stars": 3,
 		"homepage": "https://nirholas.github.io/voice/"
-	},
-	{
-		"name": "fomo-wallet-exporter",
-		"url": "https://github.com/nirholas/fomo-wallet-exporter",
-		"description": "Export fomo.family trader wallets (Solana + EVM) into GMGN / Terminal wallet-tracker import format",
-		"topics": [
-			"browser-script",
-			"copy-trading",
-			"crypto",
-			"ethereum",
-			"evm",
-			"gmgn",
-			"javascript",
-			"solana",
-			"userscript",
-			"wallet-tracker",
-			"web3",
-			"wallet-export"
-		],
-		"language": "JavaScript",
-		"stars": 1,
-		"homepage": null
 	},
 	{
 		"name": "RepoCard",
