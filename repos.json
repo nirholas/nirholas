@@ -30,7 +30,7 @@
 			"claude-code-plugin"
 		],
 		"language": "HTML",
-		"stars": 675,
+		"stars": 676,
 		"homepage": "https://xactions.app/features"
 	},
 	{
@@ -48,7 +48,7 @@
 			"sentiment"
 		],
 		"language": "TypeScript",
-		"stars": 335,
+		"stars": 336,
 		"homepage": "https://cryptocurrency.cv"
 	},
 	{
@@ -102,7 +102,7 @@
 			"live-usb"
 		],
 		"language": "Shell",
-		"stars": 126,
+		"stars": 127,
 		"homepage": "https://pai.direct"
 	},
 	{
@@ -977,6 +977,24 @@
 		"homepage": "https://nirholas.github.io/3d-avatar-companion/"
 	},
 	{
+		"name": "loom-mcp",
+		"url": "https://github.com/nirholas/loom-mcp",
+		"description": "MCP server for the three.ws Loom gallery: browse, fetch and submit community-forged GLB creations.",
+		"topics": [
+			"3d",
+			"gallery",
+			"generative-3d",
+			"glb",
+			"mcp-server",
+			"model-context-protocol",
+			"three-ws",
+			"claude-code-plugin"
+		],
+		"language": "JavaScript",
+		"stars": 13,
+		"homepage": "https://nirholas.github.io/loom-mcp/"
+	},
+	{
 		"name": "robinhood-chain-trading-bot",
 		"url": "https://github.com/nirholas/robinhood-chain-trading-bot",
 		"description": "Autonomous Robinhood Chain trading bot: four strategies, hard risk caps, paper mode by default, live dashboard.",
@@ -1012,22 +1030,22 @@
 		"homepage": "https://nirholas.github.io/sketchapedia/"
 	},
 	{
-		"name": "loom-mcp",
-		"url": "https://github.com/nirholas/loom-mcp",
-		"description": "MCP server for the three.ws Loom gallery: browse, fetch and submit community-forged GLB creations.",
+		"name": "3D-AR-Studio",
+		"url": "https://github.com/nirholas/3D-AR-Studio",
+		"description": "An AR studio for any web page: place 3D models in your room via WebXR, Quick Look or Scene Viewer. Has an MCP server.",
 		"topics": [
 			"3d",
-			"gallery",
-			"generative-3d",
+			"arcore",
+			"arkit",
+			"augmented-reality",
 			"glb",
-			"mcp-server",
-			"model-context-protocol",
-			"three-ws",
-			"claude-code-plugin"
+			"webxr",
+			"claude-code-plugin",
+			"mcp-server"
 		],
 		"language": "JavaScript",
 		"stars": 12,
-		"homepage": "https://nirholas.github.io/loom-mcp/"
+		"homepage": "https://nirholas.github.io/3D-AR-Studio/"
 	},
 	{
 		"name": "pumpfun-creator-rewards",
@@ -1066,24 +1084,6 @@
 		"homepage": "https://nirholas.github.io/pumpfun-mcp/"
 	},
 	{
-		"name": "3D-AR-Studio",
-		"url": "https://github.com/nirholas/3D-AR-Studio",
-		"description": "An AR studio for any web page: place 3D models in your room via WebXR, Quick Look or Scene Viewer. Has an MCP server.",
-		"topics": [
-			"3d",
-			"arcore",
-			"arkit",
-			"augmented-reality",
-			"glb",
-			"webxr",
-			"claude-code-plugin",
-			"mcp-server"
-		],
-		"language": "JavaScript",
-		"stars": 11,
-		"homepage": "https://nirholas.github.io/3D-AR-Studio/"
-	},
-	{
 		"name": "papertrade-sdk",
 		"url": "https://github.com/nirholas/papertrade-sdk",
 		"description": "Unofficial TypeScript SDK and read-only MCP server for Papertrade, the 1000x perps exchange on HyperEVM.",
@@ -1100,6 +1100,24 @@
 		"language": "TypeScript",
 		"stars": 11,
 		"homepage": "https://papertrade-sdk.pages.dev"
+	},
+	{
+		"name": "pumpfun-rust-client",
+		"url": "https://github.com/nirholas/pumpfun-rust-client",
+		"description": "Rust SDK for the pump and pump_amm Solana programs: instruction builders, quoting and transaction building.",
+		"topics": [
+			"rust",
+			"solana",
+			"pump-fun",
+			"blockchain",
+			"sdk",
+			"solana-program",
+			"trading",
+			"claude-code-plugin"
+		],
+		"language": "Rust",
+		"stars": 11,
+		"homepage": "https://nirholas.github.io/pumpfun-rust-client/"
 	},
 	{
 		"name": "robinhood-chain-kit",
@@ -1279,24 +1297,6 @@
 		"language": "JavaScript",
 		"stars": 10,
 		"homepage": "https://nirholas.github.io/intel-mcp/"
-	},
-	{
-		"name": "pumpfun-rust-client",
-		"url": "https://github.com/nirholas/pumpfun-rust-client",
-		"description": "Rust SDK for the pump and pump_amm Solana programs: instruction builders, quoting and transaction building.",
-		"topics": [
-			"rust",
-			"solana",
-			"pump-fun",
-			"blockchain",
-			"sdk",
-			"solana-program",
-			"trading",
-			"claude-code-plugin"
-		],
-		"language": "Rust",
-		"stars": 10,
-		"homepage": "https://nirholas.github.io/pumpfun-rust-client/"
 	},
 	{
 		"name": "readme-3d",
